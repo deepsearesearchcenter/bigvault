@@ -35,14 +35,10 @@
             "id": "2468081335920167",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "trp3 aislin.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "trp3 aislin"
+              "title": "New tab"
             }
           }
         ],
